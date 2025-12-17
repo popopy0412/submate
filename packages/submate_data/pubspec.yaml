@@ -1,0 +1,30 @@
+name: submate_data
+description: Supabase 연동 및 데이터 처리 모듈
+version: 0.0.1
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter: # Supabase Auth가 내부적으로 Flutter 의존성이 있을 수 있음
+    sdk: flutter
+
+  # Supabase SDK
+  supabase_flutter: ^2.0.0
+
+  # JSON 직렬화 및 유틸
+  json_annotation: ^4.8.1
+  freezed_annotation: ^2.4.1 # (선택) 불변 객체 사용 시
+  shared_preferences: ^2.2.2 # 간단한 로컬 저장소
+  google_sign_in: ^7.2.0
+  flutter_svg: ^2.2.3
+  flutter_local_notifications: ^18.0.0
+  timezone: ^0.9.2
+
+dev_dependencies:
+  build_runner: ^2.4.6
+  json_serializable: ^6.7.1
+  freezed: ^2.4.5
+  flutter_test:
+    sdk: flutter

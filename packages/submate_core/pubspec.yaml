@@ -1,0 +1,16 @@
+name: submate_core
+description: 공통 유틸리티 및 디자인 시스템
+version: 0.0.1
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ^0.18.1 # 날짜 포맷팅 공통 사용
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
